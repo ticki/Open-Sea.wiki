@@ -37,7 +37,7 @@ This is a list of tiles which the model occupies, relative to the model, of cour
 
 # Example
 
-Here's an 
+Here's a model for a tree.
 
 ```json5
 // Contents of the file data/models/tree.json
