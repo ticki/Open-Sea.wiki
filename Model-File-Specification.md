@@ -34,3 +34,9 @@ This is the size of the model in tiles. If a model is not contiguous for whateve
 
 
 #### sprite_data
+
+This structure contains the sprite data for the model.
+
+##### type
+
+This key is the type of the sprite data.
