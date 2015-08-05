@@ -21,16 +21,16 @@ This is the specification for model files. (`data/models/*.json`)
 
 
 
-# name
+## name
 
 This is an arbitrary name for the model. Conventionally, this should match the filename (without ".json".)
 
 
 
-# size
+## size
 
 This is the size of the model in tiles. If a model is not contiguous for whatever reason, these dimensions should encompass the whole object. Relative positions of the parts of a non-contiguous model cannot change.
 
 
 
-# sprite_data
+## sprite_data
