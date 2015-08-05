@@ -55,7 +55,10 @@ Here's a model for a tree.
   "size": [2,2],
 
   // The sprite is in a contiguous block in the default tileset, 4 tiles from the left and 2 from the top
-  "sprite_data": [{ "cut_from": [4,2] }],
+  "sprite_data": {
+    // The default (and only) sprite
+    "default": [ { "cut_from": [4,2] } ]
+  },
 
   // The tree only occupies its bottom two tiles (entities can sit behind the tree)
   "occupied_tiles": [ [0,1], [1,1] ]
