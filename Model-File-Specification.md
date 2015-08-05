@@ -33,7 +33,12 @@ Key        | Default?        | Type         | Description
 
 #### occupied_tiles
 
-This is a list of tiles which the model occupies, relative to the model, of course.
+The elements of this list take one of these two forms:
+
+- `{ "individual": [ [3,4], [4,4], [5,4] ] }`
+- `{ "rectangle": { "start": [3,4], "size": [3,1] } }`
+
+The two examples are equivalent.
 
 
 
@@ -58,8 +63,6 @@ Here's a model for a tree.
   // The tree only occupies its bottom two tiles (entities can sit behind the tree)
   "occupied_tiles": [
     { "individual": [ [0,1], [1,1] ] }
-    // alternatively:
-    // { "rect": { "start": [0,1], "size": [2,1] } }
   ]
 }
 ```
