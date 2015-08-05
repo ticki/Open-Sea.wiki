@@ -39,4 +39,10 @@ Key        | Default?      | Type         | Description
 `cut_from` | Required      | `[u32, u32]` | Where from the image to cut the tiles
 `file`     | `tileset.png` | `string`     | The path to the image, relative to `data/graphics`
 `pin_to`   | `[0, 0]`      | `[u32, u32]` | Where the graphic should be drawn relative to the model
-`size`     | `[1, 1]`      | `[u32, u32]` | The size of the rectangle cut from the image
+`size`     | Size of model | `[u32, u32]` | The size of the rectangle cut from the image
+
+
+
+## occupied_tiles
+
+This is a list of tiles which the model occupies, relative to the model, of course.
