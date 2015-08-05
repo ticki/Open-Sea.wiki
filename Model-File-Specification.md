@@ -1,4 +1,4 @@
-This is the specification for model files. (`data/models/*.json`)
+This is the specification for model files. (`data/models/*.json`) All units are tiles (16x16 pixels) unless specified otherwise.
 
 
 
@@ -37,18 +37,21 @@ This is a list of tiles which the model occupies, relative to the model, of cour
 
 # Example
 
+Here's an 
+
 ```json5
+// Contents of the file data/models/tree.json
 {
   // The name of the model
   "name": "tree",
 
-  // The size of the model in tiles
+  // The tree is 2 tiles wide, and 2 tiles high
   "size": [2,2],
 
-  // The sprite data for the model
+  // The sprite is in a contiguous block in the default tileset, 4 tiles from the left and 2 from the top
   "sprite_data": [{ "cut_from": [4,2] }],
 
-  // The "collision data" for the model
+  // The tree only occupies its bottom two tiles (entities can sit behind the tree)
   "occupied_tiles": [ [0,1], [1,1] ]
 }
 ```
