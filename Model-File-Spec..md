@@ -1,0 +1,1 @@
+This is the specification for model files found in `data/models/*.json`.
