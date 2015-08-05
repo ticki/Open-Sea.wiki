@@ -2,26 +2,6 @@ This is the specification for model files. (`data/models/*.json`)
 
 
 
-# Example
-
-```json5
-{
-  // The name of the model
-  "name": "tree",
-
-  // The size of the model in tiles
-  "size": [2,2],
-
-  // The sprite data for the model
-  "sprite_data": [{ "cut_from": [4,2] }],
-
-  // The "collision data" for the model
-  "occupied_tiles": [ [0,1], [1,1] ]
-}
-```
-
-
-
 # Keys
 
 #### name
@@ -52,3 +32,23 @@ Key        | Default?      | Type         | Description
 #### occupied_tiles
 
 This is a list of tiles which the model occupies, relative to the model, of course.
+
+
+
+# Example
+
+```json5
+{
+  // The name of the model
+  "name": "tree",
+
+  // The size of the model in tiles
+  "size": [2,2],
+
+  // The sprite data for the model
+  "sprite_data": [{ "cut_from": [4,2] }],
+
+  // The "collision data" for the model
+  "occupied_tiles": [ [0,1], [1,1] ]
+}
+```
