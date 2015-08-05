@@ -34,6 +34,6 @@ This is the size of the model in tiles. If a model is not contiguous for whateve
 
 This list contains the sprite data for the model. Each item in `sprite_data` is a structure containing one or `sprite_data` keys. Each of these structures is evaluated and then all the data is composed to form the full graphic for the model. Here is a full list of valid `sprite_data` keys:
 
-Key      | Type       | Description
----------|------------|------------
-`pin_to` | [u32, u32] | ...
+Key    | Type       | Description
+-------|------------|------------
+pin_to | [u32, u32] | ...
