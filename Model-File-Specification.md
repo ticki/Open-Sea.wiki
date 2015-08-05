@@ -35,7 +35,7 @@ This is a list of tiles which the model occupies, relative to the model, of cour
 
 
 
-# Example
+# Examples
 
 Here's a model for a tree.
 
