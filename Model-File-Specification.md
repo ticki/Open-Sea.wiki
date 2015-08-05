@@ -36,5 +36,5 @@ This list contains the sprite data for the model. Each item in `sprite_data` is 
 
 Key      | Optional? | Type       | Description
 ---------|-----------|------------|------------
-cut_from | :x:       | [u32, u32] | Where from the image to cut tiles
-pin_to   |           | [u32, u32] | Where the graphic should be drawn relative to the model
+cut_from | :x:       | [u32,u32] | Where from the image to cut tiles
+pin_to   |           | [u32,u32] | Where the graphic should be drawn relative to the model
