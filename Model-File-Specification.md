@@ -9,13 +9,7 @@ This is the specification for model files. (`data/models/*.json`)
   "size": [2,2],
 
   // The sprite data for the model
-  "sprite_data": {
-    "pin_to": [0,0],
-    "type": "basic",
-    "args": {
-      "cut_from": [4,2]
-    }
-  },
+  "sprite_data": [{ "cut_from": [4,2] }],
 
   // The "collision data" for the model
   "occupied_tiles": [ [0,1], [1,1] ]
@@ -38,18 +32,8 @@ This is the size of the model in tiles. If a model is not contiguous for whateve
 
 ## sprite_data
 
-This list contains the sprite data for the model.
+This list contains the sprite data for the model. Each item in `sprite_data` is a structure containing one or `sprite_data` keys. Each of these structures is evaluated and then all the data is composed to form the full graphic for the model. Here is a full list of valid `sprite_data` keys:
 
-#### sprite_data/pin_to
-
-This is where the graphics are drawn relative to the object. (The unit is tiles, of course.)
-
-#### sprite_data/type
-
-This key is the type of the sprite data.
-
-`type`       | `args`             | Description
--------------|--------------------|------------
-`basic`      | `cut_from`         | Cuts tiles in a contiguous block at `cut_from` the size of the object.
-`contiguous` | `cut_from`, `size` | Same as `basic` but with an arbitrary size.
-`composite`  | `data`             | ...
+Key      | Type       | Description
+---------|------------|------------
+`pin_to` | [u32, u32] | ...
