@@ -16,18 +16,21 @@ This is the size of the model in tiles. If a model is not contiguous for whateve
 
 
 
-#### sprite_data (WIP)
+#### sprite_data
 
 This list contains the data for the sprites of the model.
 
 Key        | Default?        | Type         | Description
 -----------|-----------------|--------------|------------
-`cut_from` | Required        | `[u32, u32]` | Where from the image to cut the tiles
+`cut_from` | Required        | `[u32, u32]` | Where from the image to cut the graphic
 `file`     | `"tileset.png"` | `string`     | The path to the image, relative to `data/graphics`
 `frame`    | `0`             | `u32`        | The `frame` the graphic belongs to
 `pin_to`   | `[0, 0]`        | `[u32, u32]` | Where the graphic should be drawn relative to the model
-`size`     | Size of model   | `[u32, u32]` | The size of the rectangle cut from the image
-`sprite`   | `"default"`     | `string`     | 
+`size`     | `[1, 1]`        | `[u32, u32]` | The size of the rectangle cut from the image
+`sprite`   | `"default"`     | `string`     | The sprite of the model that this graphic belongs to
+`with`     | N/A             | `structure`  | A set of graphic structures containing different defaults
+
+This is a hair complex, so check out the examples.
 
 
 
