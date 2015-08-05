@@ -16,16 +16,22 @@ This is the size of the model in tiles. If a model is not contiguous for whateve
 
 
 
-#### sprite_data
+#### sprite_data (WIP)
 
-This list contains the sprite data for the model. Each item in `sprite_data` is a structure containing one or `sprite_data` keys. Each of these structures is evaluated and then all the data is composed to form the full graphic for the model. Here is a full list of valid `sprite_data` keys:
+This list contains the data for the sprites of the model.
 
-Key        | Default?      | Type         | Description
------------|---------------|--------------|------------
-`cut_from` | Required      | `[u32, u32]` | Where from the image to cut the tiles
-`file`     | `tileset.png` | `string`     | The path to the image, relative to `data/graphics`
-`pin_to`   | `[0, 0]`      | `[u32, u32]` | Where the graphic should be drawn relative to the model
-`size`     | Size of model | `[u32, u32]` | The size of the rectangle cut from the image
+In this 
+
+Each item in `sprite_data` contains keys. Here is a full list of valid keys:
+
+Key        | Default?        | Type         | Description
+-----------|-----------------|--------------|------------
+`cut_from` | Required        | `[u32, u32]` | Where from the image to cut the tiles
+`file`     | `"tileset.png"` | `string`     | The path to the image, relative to `data/graphics`
+`frame`    | `0`             | `u32`        | The `frame` the graphic belongs to
+`pin_to`   | `[0, 0]`        | `[u32, u32]` | Where the graphic should be drawn relative to the model
+`size`     | Size of model   | `[u32, u32]` | The size of the rectangle cut from the image
+`sprite`   | `"default"`     | `string`     | 
 
 
 
