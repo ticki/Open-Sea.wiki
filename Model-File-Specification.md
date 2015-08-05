@@ -20,10 +20,6 @@ This is the size of the model in tiles. If a model is not contiguous for whateve
 
 This list contains the data for the sprites of the model.
 
-In this 
-
-Each item in `sprite_data` contains keys. Here is a full list of valid keys:
-
 Key        | Default?        | Type         | Description
 -----------|-----------------|--------------|------------
 `cut_from` | Required        | `[u32, u32]` | Where from the image to cut the tiles
@@ -55,12 +51,15 @@ Here's a model for a tree.
   "size": [2,2],
 
   // The sprite is in a contiguous block in the default tileset, 4 tiles from the left and 2 from the top
-  "sprite_data": {
-    // The default (and only) sprite
-    "default": [ { "cut_from": [4,2] } ]
-  },
+  "sprite_data": [
+    { "cut_from": [4,2] }
+  ],
 
   // The tree only occupies its bottom two tiles (entities can sit behind the tree)
-  "occupied_tiles": [ [0,1], [1,1] ]
+  "occupied_tiles": [
+    { "individual": [ [0,1], [1,1] ] }
+    // alternatively:
+    // { "rect": { "start": [0, 1], "size": [2, 1] } }
+  ]
 }
 ```
