@@ -10,8 +10,11 @@ This is the specification for model files. (`data/models/*.json`)
 
   // The sprite data for the model
   "sprite_data": {
-    "type": "continuous",
-    "start_tile": [0,0]
+    "pin_to": [0,0],
+    "type": "basic",
+    "args": {
+      "cut_from": [4,2]
+    }
   },
 
   // The "collision data" for the model
@@ -21,22 +24,32 @@ This is the specification for model files. (`data/models/*.json`)
 
 
 
-#### name
+### name
 
 This is an arbitrary name for the model. Conventionally, this should match the filename (without ".json".)
 
 
 
-#### size
+### size
 
 This is the size of the model in tiles. If a model is not contiguous for whatever reason, these dimensions should encompass the whole object. Relative positions of the parts of a non-contiguous model cannot change.
 
 
 
-#### sprite_data
+### sprite_data
 
-This structure contains the sprite data for the model.
+This list contains the sprite data for the model.
 
-##### type
+#### sprite_data/pin_to
+
+This is where the graphics are drawn relative to the object. (The unit is tiles, of course.)
+
+#### sprite_data/type
 
 This key is the type of the sprite data.
+
+`type`       | `args`             | Description
+-------------|--------------------|------------
+`basic`      | `cut_from`         | Cuts tiles in a contiguous block at `cut_from` the size of the object.
+`contiguous` | `cut_from`, `size` | Same as `basic` but with an arbitrary size.
+`composite`  | `data`             | ...
