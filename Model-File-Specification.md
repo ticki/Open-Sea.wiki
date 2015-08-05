@@ -59,7 +59,7 @@ Here's a model for a tree.
   "occupied_tiles": [
     { "individual": [ [0,1], [1,1] ] }
     // alternatively:
-    // { "rect": { "start": [0, 1], "size": [2, 1] } }
+    // { "rect": { "start": [0,1], "size": [2,1] } }
   ]
 }
 ```
