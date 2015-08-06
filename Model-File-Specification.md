@@ -52,7 +52,7 @@ A model for a 1x1 tile rock.
 // Contents of the file data/models/rock.json
 {
   // The name of the model
-  "name": "rock",
+  "name": "Rock",
 
   // The rock is 1 tile wide, and 1 tile high
   "size": [1,1],
@@ -77,13 +77,42 @@ A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 ```json5
 // Contents of the file data/models/tree.json
 {
-  "name": "tree",
+  "name": "Tree",
 
   // The tree is 2 tiles wide, and 2 tiles high
   "size": [2,2],
 
   // The sprite is in a contiguous block in the default tileset
   // (It starts at the 5th from the left, 3rd from the top tile)
+  "sprite_data": [
+    {
+      "cut_from": [4,2],
+      "size": [2,2]
+    }
+  ],
+
+  // The tree only occupies its bottom two tiles
+  // (so entities can sit behind the tree)
+  "occupied_tiles": [
+    { "individual": [ [0,1], [1,1] ] }
+  ]
+}
+```
+
+
+#### house
+
+A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
+
+```json5
+// Contents of the file data/models/house_a.json
+{
+  "name": "House A",
+
+  // The house is 5 tiles wide, and 4 tiles high
+  "size": [5,4],
+
+  // The sprite is made up of the building, the door, and the window
   "sprite_data": [
     {
       "cut_from": [4,2],
