@@ -9,11 +9,9 @@ This is the specification for model files. (`data/models/*.json`) All units are 
 This is an arbitrary name for the model. Conventionally, this should match the filename (without ".json".)
 
 
-
 #### size
 
 This is the size of the model in tiles. If a model is not contiguous for whatever reason, these dimensions should encompass the whole object. Relative positions of the parts of a non-contiguous model cannot change.
-
 
 
 #### sprite_data
@@ -33,7 +31,6 @@ Key        | Default?        | Type         | Description
 This is a hair complex, so check out the examples.
 
 
-
 #### occupied_tiles
 
 The elements of this list take one of these two forms:
@@ -46,6 +43,11 @@ The two examples are equivalent.
 
 
 # Examples
+
+####
+
+
+#### tree
 
 Here's a model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 
