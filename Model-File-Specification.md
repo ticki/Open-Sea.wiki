@@ -62,10 +62,9 @@ A model for a 1x1 tile rock.
     { "cut_from": [0,0] }
   ],
 
-  // The tree only occupies its bottom two tiles (entities can sit behind
-  // the tree)
+  // The rock occupies one tile where it is positioned
   "occupied_tiles": [
-    { "individual": [ [0,1], [1,1] ] }
+    { "individual": [ [0,0] ] }
   ]
 }
 ```
