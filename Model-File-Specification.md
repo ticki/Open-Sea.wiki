@@ -113,6 +113,7 @@ A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
   "size": [5,4],
 
   // The sprite is made up of the building, the door, and the window
+  // They are in contiguous blocks in the file data/graphics/house.png
   "sprite_data": [
     {
       "cut_from": [4,2],
