@@ -44,12 +44,36 @@ The two examples are equivalent.
 
 # Examples
 
-####
+#### rock
+
+A model for a 1x1 tile rock.
+
+```json5
+// Contents of the file data/models/rock.json
+{
+  // The name of the model
+  "name": "rock",
+
+  // The rock is 1 tile wide, and 1 tile high
+  "size": [1,1],
+
+  // The sprite is the first tile in the top left
+  "sprite_data": [
+    { "cut_from": [0,0] }
+  ],
+
+  // The tree only occupies its bottom two tiles (entities can sit behind
+  // the tree)
+  "occupied_tiles": [
+    { "individual": [ [0,1], [1,1] ] }
+  ]
+}
+```
 
 
 #### tree
 
-Here's a model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
+A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 
 ```json5
 // Contents of the file data/models/tree.json
@@ -60,10 +84,11 @@ Here's a model for a 2x2 tile tree. Its "collision box" is just the bottom two t
   // The tree is 2 tiles wide, and 2 tiles high
   "size": [2,2],
 
-  // The sprite is in a contiguous block in the default tileset, 4 tiles
-  // from the left and 2 from the top
+  // The sprite is in a contiguous block in the default tileset
+  // (It starts at the 5th from the left, 3rd from the top tile)
   "sprite_data": [
-    { "cut_from": [4,2], "size": [2,2] }
+    { "cut_from": [4,2],
+      "size": [2,2] }
   ],
 
   // The tree only occupies its bottom two tiles (entities can sit behind
