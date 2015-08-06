@@ -78,7 +78,6 @@ A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 ```json5
 // Contents of the file data/models/tree.json
 {
-  // The name of the model
   "name": "tree",
 
   // The tree is 2 tiles wide, and 2 tiles high
