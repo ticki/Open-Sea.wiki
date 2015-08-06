@@ -1,4 +1,5 @@
-This is the specification for model files. (`data/models/*.json`) All units are tiles (16x16 pixels) unless specified otherwise.
+This is the specification for model files. (`data/models/*.json`) All units are
+tiles (16x16 pixels) unless specified otherwise.
 
 
 
@@ -6,12 +7,15 @@ This is the specification for model files. (`data/models/*.json`) All units are 
 
 #### name
 
-This is an arbitrary name for the model. Conventionally, this should match the filename (without ".json".)
+This is an arbitrary name for the model. Conventionally, this should match the
+filename (without ".json".)
 
 
 #### size
 
-This is the size of the model in tiles. If a model is not contiguous for whatever reason, these dimensions should encompass the whole object. Relative positions of the parts of a non-contiguous model cannot change.
+This is the size of the model in tiles. If a model is not contiguous for
+whatever reason, these dimensions should encompass the whole object. Relative
+positions of the parts of a non-contiguous model cannot change.
 
 
 #### sprite_data
@@ -28,7 +32,7 @@ Key        | Default?        | Type         | Description
 `sprite`   | `"default"`     | `string`     | The sprite of the model that this graphic belongs to
 `with`     | N/A             | `structure`  | A set of graphic structures containing different defaults
 
-This is a hair complex, so check out the examples.
+This is a bit complex, so check out the examples.
 
 
 #### occupied_tiles
@@ -137,10 +141,8 @@ A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
     }
   ],
 
-  // The tree only occupies its bottom two tiles
-  // (so entities can sit behind the tree)
   "occupied_tiles": [
-    { "individual": [ [0,1], [1,1] ] }
+    { "rectangle": { "start": [0,1], "size": [5,3] } }
   ]
 }
 ```
