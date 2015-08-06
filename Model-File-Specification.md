@@ -11,13 +11,6 @@ This is an arbitrary name for the model. Conventionally, this should match the
 filename (without ".json".)
 
 
-#### size
-
-This is the size of the model in tiles. If a model is not contiguous for
-whatever reason, these dimensions should encompass the whole object. Relative
-positions of the parts of a non-contiguous model cannot change.
-
-
 #### sprite_data
 
 This list contains the data for the sprites of the model.
@@ -58,9 +51,6 @@ A model for a 1x1 tile rock.
   // The name of the model
   "name": "Rock",
 
-  // The rock is 1 tile wide, and 1 tile high
-  "size": [1,1],
-
   // The sprite is the first from the left, second from the top of the
   // default tileset
   "sprite_data": [
@@ -83,9 +73,6 @@ A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 // Contents of the file data/models/tree.json
 {
   "name": "Tree",
-
-  // The tree is 2 tiles wide, and 2 tiles high
-  "size": [2,2],
 
   // The sprite is in a contiguous block in the default tileset
   // (It starts at the 5th from the left, 3rd from the top tile)
@@ -113,9 +100,6 @@ A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
 // Contents of the file data/models/house_a.json
 {
   "name": "House A",
-
-  // The house is 5 tiles wide, and 4 tiles high
-  "size": [5,4],
 
   // The sprite is made up of the building, the door, and the window
   // They are in contiguous blocks in the file data/graphics/house.png
@@ -160,8 +144,6 @@ grass. It's animated so it looks like the flowers blow in the wind.
 {
   "name": "Flower",
 
-  "size": [1,1],
-
   // The sprite is made up of the grass and the flowers. It's animated.
   "sprite_data": [
     {
@@ -199,8 +181,6 @@ fixed on a wall. It can be switched on and off, however.
 // Contents of the file data/models/wall_lamp.json
 {
   "name": "Wall Lamp",
-
-  "size": [1,1],
 
   // When the lamp is switched on, it changes sprites. (That functionality
   // is not encoded here, but when the model is loaded, the game logic can
