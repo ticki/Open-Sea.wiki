@@ -165,6 +165,8 @@ grass. It's animated so it looks like the flowers blow in the wind.
   "sprite_data": [
     {
       "with": {
+        // The default for "frame" is already 0. This just makes it look
+        // consistent with the next "with" block.
         "defaults": { "frame": 0 },
         "data": [
           { "cut_from": [1,0] }, // grass
