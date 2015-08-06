@@ -122,6 +122,7 @@ A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
     {
       "with": {
         "defaults": { "file": "house.png" },
+        // All of these items will cut from house.png by default
         "data": [
           { // the building
             "cut_from": [0,0],
@@ -144,5 +145,43 @@ A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
   "occupied_tiles": [
     { "rectangle": { "start": [0,1], "size": [5,3] } }
   ]
+}
+```
+
+
+#### flowers
+
+A model for a 1x1 flower tile. It doesn't collide; it's just decoration for the
+grass. It's animated so it looks like the flowers blow in the wind.
+
+```json5
+// Contents of the file data/models/flower.json
+{
+  "name": "Flower",
+
+  "size": [1,1],
+
+  // The sprite is made up of the grass and the flowers. It's animated.
+  "sprite_data": [
+    {
+      "with": {
+        "defaults": { "frame": 0 },
+        "data": [
+          { "cut_from": [1,0] }, // grass
+          { "cut_from": [2,0] }  // flowers (first frame)
+        ]
+      },
+      "with": {
+        "defaults": { "frame": 1 },
+        "data": [
+          { "cut_from": [1,0] }, // grass
+          { "cut_from": [3,0] }  // flowers (second frame)
+        ]
+      }
+    }
+  ],
+
+  // Does not occupy space
+  "occupied_tiles": []
 }
 ```
