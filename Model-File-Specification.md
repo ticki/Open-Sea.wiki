@@ -91,8 +91,8 @@ A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
       "size": [2,2] }
   ],
 
-  // The tree only occupies its bottom two tiles (entities can sit behind
-  // the tree)
+  // The tree only occupies its bottom two tiles
+  // (so entities can sit behind the tree)
   "occupied_tiles": [
     { "individual": [ [0,1], [1,1] ] }
   ]
