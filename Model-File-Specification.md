@@ -85,8 +85,10 @@ A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
   // The sprite is in a contiguous block in the default tileset
   // (It starts at the 5th from the left, 3rd from the top tile)
   "sprite_data": [
-    { "cut_from": [4,2],
-      "size": [2,2] }
+    {
+      "cut_from": [4,2],
+      "size": [2,2]
+    }
   ],
 
   // The tree only occupies its bottom two tiles
