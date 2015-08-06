@@ -61,7 +61,8 @@ A model for a 1x1 tile rock.
   // The rock is 1 tile wide, and 1 tile high
   "size": [1,1],
 
-  // The sprite is the first from the left, second from the top of the default tileset
+  // The sprite is the first from the left, second from the top of the
+  // default tileset
   "sprite_data": [
     { "cut_from": [0,1] }
   ],
