@@ -202,9 +202,9 @@ fixed on a wall. It can be switched on and off, however.
 
   "size": [1,1],
 
-  // When the lamp is switched on, it changes sprites. (That functionality is
-  // not encoded here, but when the model is loaded, the game logic can access
-  // the "off" sprite and the "on" sprite.) The sprite is in the file
+  // When the lamp is switched on, it changes sprites. (That functionality
+  // is not encoded here, but when the model is loaded, the game logic can
+  // access the "off" sprite and the "on" sprite.) The sprite is in the file
   // data/graphics/light.png.
   "sprite_data": [
     {
