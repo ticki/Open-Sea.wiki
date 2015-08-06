@@ -60,12 +60,14 @@ Here's a model for a 2x2 tile tree. Its "collision box" is just the bottom two t
   // The tree is 2 tiles wide, and 2 tiles high
   "size": [2,2],
 
-  // The sprite is in a contiguous block in the default tileset, 4 tiles from the left and 2 from the top
+  // The sprite is in a contiguous block in the default tileset, 4 tiles
+  // from the left and 2 from the top
   "sprite_data": [
     { "cut_from": [4,2], "size": [2,2] }
   ],
 
-  // The tree only occupies its bottom two tiles (entities can sit behind the tree)
+  // The tree only occupies its bottom two tiles (entities can sit behind
+  // the tree)
   "occupied_tiles": [
     { "individual": [ [0,1], [1,1] ] }
   ]
