@@ -15,15 +15,17 @@ filename (without ".json".)
 
 This list contains the data for the sprites of the model.
 
-Key        | Default?        | Type        | Description
------------|-----------------|-------------|------------
-`cut_from` | `[0,0]`         | `[u32,u32]` | Where from the image to cut the graphic
-`file`     | `"tileset.png"` | `string`    | The path to the image, relative to `data/graphics`
-`frame`    | `0`             | `u32`       | The `frame` the graphic belongs to
-`pin_to`   | `[0,0]`         | `[u32,u32]` | Where the graphic should be drawn relative to the model
-`size`     | `[1,1]`         | `[u32,u32]` | The size of the rectangle cut from the image
-`sprite`   | `"default"`     | `string`    | The sprite of the model that this graphic belongs to
-`with`     | N/A             | `structure` | A set of graphic structures containing different defaults
+Key          | Default?        | Type        | Description
+-------------|-----------------|-------------|------------
+`cut_from`   | `[0,0]`         | `[u32,u32]` | Where from the image to cut the graphic
+`cut_offset` | `[0,0]`         | `[i8,i8]`   | The *pixel* offset of the graphic in the source image
+`file`       | `"tileset.png"` | `string`    | The path to the image, relative to `data/graphics`
+`frame`      | `0`             | `u32`       | The `frame` the graphic belongs to
+`pin_offset` | `[0,0]`         | `[i8,i8]`   | The *pixel* offset of the graphic on the model
+`pin_to`     | `[0,0]`         | `[u32,u32]` | Where the graphic should be drawn relative to the model
+`size`       | `[1,1]`         | `[u32,u32]` | The size of the rectangle cut from the image
+`sprite`     | `"default"`     | `string`    | The sprite of the model that this graphic belongs to
+`with`       | N/A             | `structure` | A set of graphic structures containing different defaults
 
 This is a bit complex, so check out the examples.
 
