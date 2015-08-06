@@ -196,7 +196,7 @@ A model for a 1x1 light fixture. It doesn't occupy space or collide; it is
 fixed on a wall. It can be switched on and off, however.
 
 ```json5
-// Contents of the file data/models/wall-lamp.json
+// Contents of the file data/models/wall_lamp.json
 {
   "name": "Wall Lamp",
 
