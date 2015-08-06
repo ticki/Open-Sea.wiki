@@ -48,7 +48,7 @@ The two examples are equivalent.
 
 # Examples
 
-#### rock
+#### Rock
 
 A model for a 1x1 tile rock.
 
@@ -74,7 +74,7 @@ A model for a 1x1 tile rock.
 ```
 
 
-#### tree
+#### Tree
 
 A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 
@@ -104,7 +104,7 @@ A model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 ```
 
 
-#### house
+#### House
 
 A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
 
@@ -149,7 +149,7 @@ A model for a 5x4 tile house. Its "collision box" is the bottom 5x3 tiles.
 ```
 
 
-#### flowers
+#### Flower
 
 A model for a 1x1 flower tile. It doesn't collide; it's just decoration for the
 grass. It's animated so it looks like the flowers blow in the wind.
@@ -176,6 +176,46 @@ grass. It's animated so it looks like the flowers blow in the wind.
         "data": [
           { "cut_from": [1,0] }, // grass
           { "cut_from": [3,0] }  // flowers (second frame)
+        ]
+      }
+    }
+  ],
+
+  // Does not occupy space
+  "occupied_tiles": []
+}
+```
+
+
+#### Wall Lamp
+
+A model for a 1x1 light fixture. It doesn't occupy space or collide; it is
+fixed on a wall. It can be switched on and off, however.
+
+```json5
+// Contents of the file data/models/wall-lamp.json
+{
+  "name": "Wall Lamp",
+
+  "size": [1,1],
+
+  // When the lamp is switched on, it changes sprites. (That functionality is
+  // not encoded here, but when the model is loaded, the game logic can access
+  // the "off" sprite and the "on" sprite.) The sprite is in the file
+  // data/graphics/light.png.
+  "sprite_data": [
+    {
+      "with": {
+        "defaults": { "file": "light.png" },
+        "data": [
+          {
+            "sprite": "off",
+            "cut_from": [0,0]
+          },
+          {
+            "sprite": "on",
+            "cut_from": [1,0]
+          }
         ]
       }
     }
