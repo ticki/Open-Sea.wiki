@@ -47,7 +47,7 @@ The two examples are equivalent.
 
 # Examples
 
-Here's a model for a tree.
+Here's a model for a 2x2 tile tree. Its "collision box" is just the bottom two tiles.
 
 ```json5
 // Contents of the file data/models/tree.json
