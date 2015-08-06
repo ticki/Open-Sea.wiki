@@ -22,7 +22,7 @@ Key          | Default?        | Type        | Description
 `file`       | `"tileset.png"` | `string`    | The path to the image, relative to `data/graphics`
 `frame`      | `0`             | `u32`       | The `frame` the graphic belongs to
 `pin_offset` | `[0,0]`         | `[i8,i8]`   | The *pixel* offset of the graphic on the model
-`pin_to`     | `[0,0]`         | `[u32,u32]` | Where the graphic should be drawn relative to the model
+`pin_to`     | `[0,0]`         | `[i32,i32]` | Where the graphic should be drawn relative to the model
 `size`       | `[1,1]`         | `[u32,u32]` | The size of the rectangle cut from the image
 `sprite`     | `"default"`     | `string`    | The sprite of the model that this graphic belongs to
 `with`       | N/A             | `structure` | A set of graphic structures containing different defaults
